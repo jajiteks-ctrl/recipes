@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes</title>
+    <link rel = "stylesheet" href = "index.css" />
+
+   
+</head>
+
+<body>
+
+    <div class="bg-container">
+
+        <input type="search" placeholder="Searc your dish here....." id="searchValue" />
+        <button onclick="searcItem()">Search</button>
+        <select id="cusineFilter" onclick="filterBycusine()">
+            <option value="">filter by Cuisine</option>
+            <option value="Italian">Italian</option>
+            <option value="Asian">Asian</option>
+            <option value="Indian">Indian</option>
+            <option value="Pakistani">Pakistani</option>
+            <option value="American">American</option>
+            <option value="Mexican">Mexican</option>
+            <option value="Mediterranean">Mediterranean</option>
+        </select>
+        <select id="mealFilter" onchange="filterByMeat()">
+            <option value="">filter by meal</option>
+            <option value="Breakfast">Breakfast</option>
+            <option value="Lunch">Lunch</option>
+            <option value="Dinner">Dinner</option>
+        </select>
+        <button onclick="getAllRecipes()">Get all Recipes</button>
+
+        <div id="itemContainer" class="item-container">
+
+        </div>
+
+
+    </div>
+
+    <script src = "index.js">
+
+    </script>
+
+</body>
+
+</html>
